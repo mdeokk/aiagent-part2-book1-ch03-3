@@ -2,7 +2,7 @@ import requests
 from bs4 import BeautifulSoup
 
 url = "https://news.naver.com/section/103"
-""
+
 headers = {"User-Agent": "Mozilla/5.0"}
 
 resp = requests.get(url, headers=headers)
